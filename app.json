@@ -8,6 +8,9 @@
       "expo-router"
     ],
     "name": "rn-skia-many-images",
-    "slug": "rn-skia-many-images"
+    "slug": "rn-skia-many-images",
+    "ios": {
+      "bundleIdentifier": "com.tupic.rn-skia-many-images"
+    }
   }
 }
