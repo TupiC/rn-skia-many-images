@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "scheme": "skia",
+    "web": {
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "name": "rn-skia-many-images",
+    "slug": "rn-skia-many-images"
+  }
+}
