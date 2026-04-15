@@ -3,4 +3,5 @@ export type CanvasItem = {
     x: number;
     y: number;
     radius: number;
+    iconUrl?: string;
 };
